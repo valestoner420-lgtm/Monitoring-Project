@@ -1,0 +1,6 @@
+{
+  "name": "KendaliPro — Project Control & Financial Monitoring",
+  "description": "Enterprise project control, S-curve progress tracking, contract value monitoring, administration readiness, and billing pipeline dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
